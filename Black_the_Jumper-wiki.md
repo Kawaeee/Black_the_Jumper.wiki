@@ -13,13 +13,13 @@ Welcome to the Black_the_Jumper wiki!
   -Compete score with your friends. :)
 
 Resources
--CD,DVD Cover link : 
+- CD,DVD Cover link : 
 https://github.com/xSiri/Black_the_Jumper/tree/master/Cover
--Video Gameplay link : 
+- Video Gameplay link : 
 https://github.com/xSiri/Black_the_Jumper/tree/master/Video
--Word Instructions link : 
+- Word Instructions link : 
 https://github.com/xSiri/Black_the_Jumper/tree/master/Instruction
--Image link : 
+- Image link : 
 https://github.com/xSiri/Black_the_Jumper/tree/master/images
--Sound effect link : 
+- Sound effect link : 
 https://github.com/xSiri/Black_the_Jumper/tree/master/sounds
