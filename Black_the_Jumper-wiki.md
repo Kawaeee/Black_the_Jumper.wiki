@@ -5,7 +5,7 @@ Welcome to the Black_the_Jumper wiki!
  https://github.com/xSiri/Black_the_Jumper/releases
     - That we have to control Black to reach a goal by jump over the floating block.
       - press Space to JUMP, press Ctrl to charge x-axis power, press Shift to charge y-axis power.
- # you can only charge your x,y power on the block and startpoint.
+   you can only charge your x,y power on the block and startpoint.
    - we have 4 stages to play - EASY,NORMAL,HARD,EX
    - each stage using 3 minutes.
    - drop to a ground count as 1 time death.
