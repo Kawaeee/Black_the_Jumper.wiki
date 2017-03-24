@@ -1,25 +1,25 @@
 # Java Questions
-    Q1. Why is Java called the “Platform Independent Programming Language”?
-    Ans -
-    Q2. What is the difference between JDK and JRE?
-    Ans -
+    **Q1. Why is Java called the “Platform Independent Programming Language”?**
+    Ans. -
+    Q2. What is the difference be1. * tween JDK and JRE?
+    Ans. -
     Q3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?
-    Ans -
+    Ans. -
     Q4. What does the “static” keyword as seen in “public static void main(String[] args)” mean?
-    Ans -
+    Ans. -
     Q5. Why can’t you access “non-static variables” in the “static” context?
-    Ans -
+    Ans. -
     Q6. What is a constructor? What does a “default constructor” look like?
-    Ans -
+    Ans. -
     Q7. What is the difference between String s1 = new String(“CSC105”); and String s2 = “CSC105”;?
-    Ans -
+    Ans. -
     Q8. What is the difference between the “==” operator and the “equals” method?
-    Ans -
+    Ans. -
     Q9. What is the difference between the “String”, “StringBuilder”, and “StringBuffer” classes?
-    Ans -
+    Ans. -
     Q10. What is the difference between the “final” keyword and the “finally” keyword?
-    Ans -
-    Q11. What are Java’s “enum” classes?
-    Ans -
-    Q12. What are the basic “Interfaces” of the Java Collections Framework (JCF)?
-    Ans -
+    Ans. -
+    Q11. What are Java’s “enum” classes?    
+    Ans. -
+    Q12. What are the basic “Interfaces” of the Java Collections Framework (JCF)?    
+    Ans. -
