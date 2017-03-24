@@ -1,7 +1,7 @@
 # Java Questions
-    **Q1. Why is Java called the “Platform Independent Programming Language”?**
+    Q1. Why is Java called the “Platform Independent Programming Language”?
     Ans. -
-    Q2. What is the difference be1. * tween JDK and JRE?
+    Q2. What is the difference between JDK and JRE?
     Ans. -
     Q3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?
     Ans. -
