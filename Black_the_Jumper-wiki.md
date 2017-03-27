@@ -10,7 +10,7 @@ Welcome to the Black_the_Jumper wiki!
    - each stage using 3 minutes.
    - drop to a ground count as 1 time death.
    - when you reach a goal show your score,death,time left.
-  -Compete score with your friends. :)
+   - Compete score with your friends. :)
 
 Resources
 - CD,DVD Cover link : 
