@@ -26,7 +26,7 @@ Q4. What does the “static” keyword as seen in “public static void main(Str
     Ans. - It can call directly without instantiate.
 Q5. Why can’t you access “non-static variables” in the “static” context?  
   
-    Ans. - Non-static variable ->
+    Ans. - It can't access because non-static variables can use only on their class,other class can't use them.Static variable can use on any class,other class can use them by declare class before using variable like this World.level -> it means variable level that in the World class. 
          
 Q6. What is a constructor? What does a “default constructor” look like?  
   
