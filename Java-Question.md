@@ -1,11 +1,14 @@
 # Java Questions
 
     Q1. Why is Java called the “Platform Independent Programming Language”?
-    Ans. -
+    Ans. - because it can run on any platform.
     Q2. What is the difference between JDK and JRE?
-    Ans. -
+    Ans. - JDK or Java Development Kit -> use for java programming.
+           JRE or  Java Runtime Environment -> only run java program, can't develop java program.
     Q3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?
-    Ans. -
+    Ans. - byte,short,int,long,float,double,boolean,char
+          Autoboxing ->
+          Unboxing ->
     Q4. What does the “static” keyword as seen in “public static void main(String[] args)” mean?
     Ans. -
     Q5. Why can’t you access “non-static variables” in the “static” context?
