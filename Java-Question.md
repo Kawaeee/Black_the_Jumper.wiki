@@ -10,7 +10,7 @@
           Autoboxing ->
           Unboxing ->
     Q4. What does the “static” keyword as seen in “public static void main(String[] args)” mean?  
-    Ans. -
+    Ans. - it can call directly without instantiate.
     Q5. Why can’t you access “non-static variables” in the “static” context?  
     Ans. -
     Q6. What is a constructor? What does a “default constructor” look like?  
