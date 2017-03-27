@@ -2,7 +2,7 @@
 
 Q1. Why is Java called the “Platform Independent Programming Language”?  
 
-    Ans. - after java executed, it can run on any platform without executed again.  
+    Ans. - After java executed, it can run on any platform without executed again.  
 Q2. What is the difference between JDK and JRE?  
 
     Ans. - JDK or Java Development Kit -> use for developing java program.  
@@ -15,14 +15,25 @@ Q3. What are the primitive data types supported by Java? What is “Autoboxing a
           Unboxing ->
 Q4. What does the “static” keyword as seen in “public static void main(String[] args)” mean?  
   
-    Ans. - it can call directly without instantiate.
+    Ans. - It can call directly without instantiate.
 Q5. Why can’t you access “non-static variables” in the “static” context?  
   
     Ans. -
 Q6. What is a constructor? What does a “default constructor” look like?  
   
     Ans. - Constructor is execution when create a new object,default constructor -> constructor that we don't require specific parameter of constructor 
-    Example :   
+    Example :   public class Player{
+                  String name,id;                   
+                   public Player(){
+                      name = "";
+                       id  = "59130500xxx";
+                       }
+                   public Player(String name,String id){
+                      this.name = name;
+                      this.id = id;
+                       }
+                  }
+
 Q7. What is the difference between String s1 = new String(“CSC105”); and String s2 = “CSC105”;?   
  
     Ans. -
