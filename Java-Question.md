@@ -1,19 +1,19 @@
 # Java Questions
 
 Q1. Why is Java called the “Platform Independent Programming Language”?  
-    Ans. - after java executed, it can run on any platform without executed again.
-    Q2. What is the difference between JDK and JRE?  
+    Ans. - after java executed, it can run on any platform without executed again.  
+Q2. What is the difference between JDK and JRE?  
     Ans. - JDK or Java Development Kit -> use for developing java program.
            JRE or  Java Runtime Environment -> only run java program, can't develop java program.
-    Q3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?  
+Q3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?  
     Ans. - byte,short,int,long,float,double,boolean,char
           Autoboxing ->
           Unboxing ->
-    Q4. What does the “static” keyword as seen in “public static void main(String[] args)” mean?  
+Q4. What does the “static” keyword as seen in “public static void main(String[] args)” mean?  
     Ans. - it can call directly without instantiate.
-    Q5. Why can’t you access “non-static variables” in the “static” context?  
+Q5. Why can’t you access “non-static variables” in the “static” context?  
     Ans. -
-    Q6. What is a constructor? What does a “default constructor” look like?  
+Q6. What is a constructor? What does a “default constructor” look like?  
     Ans. - Constructor is execution when create a new object,default constructor -> constructor that we don't require specific parameter of constructor 
     Example :   
     Q7. What is the difference between String s1 = new String(“CSC105”); and String s2 = “CSC105”;?  
