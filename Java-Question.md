@@ -1,4 +1,5 @@
 # Java Questions
+
     Q1. Why is Java called the “Platform Independent Programming Language”?
     Ans. -
     Q2. What is the difference between JDK and JRE?
