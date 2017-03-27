@@ -26,7 +26,7 @@ Q4. What does the “static” keyword as seen in “public static void main(Str
     Ans. - It can call directly without instantiate.
 Q5. Why can’t you access “non-static variables” in the “static” context?  
   
-    Ans. -
+    Ans. - 
 Q6. What is a constructor? What does a “default constructor” look like?  
   
     Ans. - Constructor is execution when create a new object,default constructor -> constructor that we don't require specific parameter of constructor 
@@ -52,9 +52,9 @@ Q8. What is the difference between the “==” operator and the “equals” me
            equals() use to check Objects that have a same value.
 Q9. What is the difference between the “String”, “StringBuilder”, and “StringBuffer” classes?
     
-    Ans. - String ->
-           StringBuilder ->
-           StringBuffer ->
+    Ans. - String -> immutable -> it can't change value that it store in String object.
+           StringBuilder -> mutable,faster than StringBuffer because it isn't a thread safe. 
+           StringBuffer -> mutable -> it can change value that it store in String object. 
 Q10. What is the difference between the “final” keyword and the “finally” keyword?    
 
     Ans. - final -> if it in front of the variable type it means it can't change the value
@@ -68,4 +68,4 @@ Q11. What are Java’s “enum” classes?
                        }
 Q12. What are the basic “Interfaces” of the Java Collections Framework (JCF)?   
      
-    Ans. - 
+    Ans. - Set, List, Queue, Deque and Map.
