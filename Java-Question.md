@@ -31,8 +31,7 @@ Q5. Why can’t you access “non-static variables” in the “static” contex
 Q6. What is a constructor? What does a “default constructor” look like?  
   
     Ans. - Constructor is execution when create a new object.
-         - default constructor is a constructor that we don't require specific parameter of constructor.
-.
+         - default constructor is a constructor that we don't require specific parameter of constructor.  
     Example :   public class Player{
                   String name,id;                   
                    public Player(){ // default constructor without any parameters
