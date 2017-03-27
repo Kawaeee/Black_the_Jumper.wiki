@@ -16,6 +16,7 @@ Q3. What are the primitive data types supported by Java? What is “Autoboxing a
           Example : 
                   Integer i = 10;
                   int x = i; // unboxing 
+
                   int i = 10;
                   Integer x = i;// autoboxing
                 
@@ -43,20 +44,28 @@ Q6. What is a constructor? What does a “default constructor” look like?
 
 Q7. What is the difference between String s1 = new String(“CSC105”); and String s2 = “CSC105”;?   
  
-    Ans. -
+    Ans. - s1 ->  create an address that stores "CSC105" and point to it.
+           s2 ->  point to address that store "CSC105",it doesn't create an new address.
 Q8. What is the difference between the “==” operator and the “equals” method?  
     
-    Ans. -
+    Ans. - "==" operator use to check that two references are same to each other.
+           equals() use to check Objects that have a same value.
 Q9. What is the difference between the “String”, “StringBuilder”, and “StringBuffer” classes?
     
-    Ans. -
+    Ans. - String ->
+           StringBuilder ->
+           StringBuffer ->
 Q10. What is the difference between the “final” keyword and the “finally” keyword?    
 
     Ans. - final -> if it in front of the variable type it means it can't change the value
          - finally -> same as final but use in try-catch
 Q11. What are Java’s “enum” classes?    
   
-    Ans. - enum 
+    Ans. - enum class is a class that contains set of constants.
+           Example : public enum Day {
+                  SUNDAY, MONDAY, TUESDAY, WEDNESDAY,
+                  THURSDAY, FRIDAY, SATURDAY 
+                       }
 Q12. What are the basic “Interfaces” of the Java Collections Framework (JCF)?   
      
-    Ans. -
+    Ans. - 
