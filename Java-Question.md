@@ -22,8 +22,9 @@
     Q9. What is the difference between the “String”, “StringBuilder”, and “StringBuffer” classes?
     Ans. -
     Q10. What is the difference between the “final” keyword and the “finally” keyword?
-    Ans. -
+    Ans. - final -> if it in front of the variable type it means it can't change the value
+         - finally -> same as final but use in try-catch
     Q11. What are Java’s “enum” classes?    
-    Ans. -
+    Ans. - enum 
     Q12. What are the basic “Interfaces” of the Java Collections Framework (JCF)?    
     Ans. -
