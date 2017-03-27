@@ -11,8 +11,15 @@ Q2. What is the difference between JDK and JRE?
 Q3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?  
 
     Ans. - byte,short,int,long,float,double,boolean,char
-          Autoboxing ->
-          Unboxing ->
+          Autoboxing ->  conversion of primitive data types into an object.
+          Unboxing ->  conversion of an object into primitive data types.
+          Example : 
+                  Integer i = 10;
+                  int x = i; // unboxing 
+                  int i = 10;
+                  Integer x = i;// autoboxing
+                
+                  
 Q4. What does the “static” keyword as seen in “public static void main(String[] args)” mean?  
   
     Ans. - It can call directly without instantiate.
@@ -24,11 +31,11 @@ Q6. What is a constructor? What does a “default constructor” look like?
     Ans. - Constructor is execution when create a new object,default constructor -> constructor that we don't require specific parameter of constructor 
     Example :   public class Player{
                   String name,id;                   
-                   public Player(){
+                   public Player(){ // default constructor without any parameters
                       name = "";
                        id  = "59130500xxx";
                        }
-                   public Player(String name,String id){
+                   public Player(String name,String id){ //constructor that require two String
                       this.name = name;
                       this.id = id;
                        }
